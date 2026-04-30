@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+body{
+  background: #222;
+  color:#fff;
+  front-family:sans-serif;
+}
+.curd{
+  width:80%;
+  margin:auto;
+  padding:20px;
+  margin-left:15%;
+}
+.head{
+  text-align:center;
+  text-transform:uppercase;
+  margin:10px 0;
+}
+.input{
+  width: 100%;
+  height: 50px;
+  outline:none;
+  border:none;
+  background:#fff ;
+    margin: 8px ;
+  border-radius: 4px;
+  padding: 10px;
+  color: #000;
+}
+input:focus{
+  background: #fff;
+  transform:scale(1.1);
+}
+.price{
+  display:flex;
+  gap:10px;
+}
+.price input{
+  width:20%;
+}
+#total{
+  background: #f10;
+  padding:5px 10px;
+  border-radius: 4px;
+}
+#total::before{
+  content:'Total:'
+}
+#delete All {
+   margin :20px 0;
+}
+button{
+  width:100%;
+  height:35px;
+  cursor:pointer;
+  background: #39005c;
+  color:white;
+  border:none;
+  border-radius: 20px;
+  margin-top:10px;
+  transition: 0.5s;
+
+}
+button:hover{
+  background:#a646e2;
+  letter-spacing:1px;
+
+}
+input,button{
+  width:100%;
+  margin:5px 0;
+  border-radius:5px;
+  border:none;
+  height:35px;
+}
+.btnSearch{
+  display:flex;
+  justify-content:space-between;
+}
+.btnSearch button{
+  width:45%;
+}
+table{
+  width:100%;
+  text-align: center;
+  margin:10px 0;
+
+}
+table th{
+  text-transform: uppercase;
+}
+th,td{
+  padding:5px;
+}
